@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Académica</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Agenda Académica</h1>
+    <p>Organiza tus tareas, trabajos y exámenes</p>
+  </header>
+
+  <main>
+    <section class="tarjeta">
+      <h2>Nueva tarea</h2>
+      <form id="formulario-tarea">
+        <label for="titulo">Título *</label>
+        <input type="text" id="titulo" maxlength="60" placeholder="Ej: Informe de laboratorio">
+
+        <label for="materia">Materia</label>
+        <input type="text" id="materia" placeholder="Ej: Programación III">
+
+        <label for="fecha">Fecha de entrega *</label>
+        <input type="date" id="fecha">
+
+        <label for="prioridad">Prioridad</label>
+        <select id="prioridad">
+          <option value="Alta">Alta</option>
+          <option value="Media" selected>Media</option>
+          <option value="Baja">Baja</option>
+        </select>
+
+        <button type="submit" id="boton-agregar">Agregar tarea</button>
+      </form>
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+
+    <!-- Lista de tareas -->
+    <section class="tarjeta">
+      <h2>Mis tareas</h2>
+
+      <div class="resumen">
+        <span>Total: <strong id="total">0</strong></span>
+        <span>Pendientes: <strong id="pendientes">0</strong></span>
+        <span>Completadas: <strong id="completadas">0</strong></span>
+      </div>
+
+      <div class="controles">
+        <input type="text" id="buscar" placeholder="Buscar por título o materia">
+        <select id="filtro">
+          <option value="todas">Todas</option>
+          <option value="pendientes">Pendientes</option>
+          <option value="completadas">Completadas</option>
+        </select>
+      </div>
+
+      <ul id="lista-tareas"></ul>
+      <p id="sin-tareas" class="sin-tareas">No hay tareas para mostrar.</p>
+    </section>
+  </main>
+
+  <footer>Proyecto Final - Programación III</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
