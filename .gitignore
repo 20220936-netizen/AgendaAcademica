@@ -1,0 +1,6 @@
+# Dependencias
+node_modules/
+
+# Resultados temporales de Playwright
+test-results/
+playwright-report/
